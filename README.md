@@ -1,2 +1,0 @@
-# TenantOS
-Multi-Tenant B2B SaaS Architecture
